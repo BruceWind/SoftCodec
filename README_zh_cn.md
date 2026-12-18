@@ -4,7 +4,6 @@
 
 **基于 Android NDK / JNI 实现的纯软件音视频直播推流方案：集成 [OpenH264](https://github.com/cisco/openh264) 与 [x264](https://www.videolan.org/developers/x264.html) H.264 视频软编、[FDK-AAC](https://github.com/mstorsjo/fdk-aac) 音频编码、YUV420 格式转换、FLV 封装以及 `librtmp` 实时 RTMP 推流。**
 
-[![Build](https://github.com/BruceWind/SoftCodec/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/BruceWind/SoftCodec/actions/workflows/build.yml)
 [![Platform](https://img.shields.io/badge/Platform-Android%20NDK%20%2F%20JNI-3DDC84?logo=android&logoColor=white)](https://developer.android.com/ndk)
 [![Video Codec](https://img.shields.io/badge/Video-OpenH264%20%7C%20x264%20(H.264)-blue)](#模块架构说明)
 [![Audio Codec](https://img.shields.io/badge/Audio-FDK--AAC-orange)](#核心功能与路线图)

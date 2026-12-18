@@ -4,7 +4,6 @@
 
 **An Android NDK / JNI live streaming library featuring software H.264 video encoding ([OpenH264](https://github.com/cisco/openh264) & [x264](https://www.videolan.org/developers/x264.html)), [FDK-AAC](https://github.com/mstorsjo/fdk-aac) audio encoding, YUV420 conversion, FLV muxing, and real-time RTMP push via `librtmp`.**
 
-[![Build](https://github.com/BruceWind/SoftCodec/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/BruceWind/SoftCodec/actions/workflows/build.yml)
 [![Platform](https://img.shields.io/badge/Platform-Android%20NDK%20%2F%20JNI-3DDC84?logo=android&logoColor=white)](https://developer.android.com/ndk)
 [![Video Codec](https://img.shields.io/badge/Video-OpenH264%20%7C%20x264%20(H.264)-blue)](#module-overview)
 [![Audio Codec](https://img.shields.io/badge/Audio-FDK--AAC-orange)](#features-and-roadmap)
